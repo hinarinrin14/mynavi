@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  
+  <title>攻略せよ！マイナビEXPO</title>
+<!-- reset.css destyle -->
+	<link rel="stylesheet"
+  	href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"/>
+	
+	
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/livechat.css">
+  <link rel="stylesheet" href="css/questmap.css">
+  <script>
+  (function(d) {
+    var config = {
+      kitId: 'tub3hob',
+      scriptTimeout: 3000,
+      async: true
+    },
+    h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,"")+" wf-inactive";},config.scriptTimeout),tk=d.createElement("script"),f=false,s=d.getElementsByTagName("script")[0],a;h.className+=" wf-loading";tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!="complete"&&a!="loaded")return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)
+  })(document);
+</script>
+</head>
+<body>
+	
+	
+  <header>
+    <img src="img/kigyoulogo.png" alt="ロゴ" class="logo">
+    <nav>
+      <img src="img/ni01sozai01.png" alt="メニュー" id="menu-toggle" class="hamburger-menu">
+      <ul id="nav-list" class="hidden">
+        <li><a href="#main-view">トップページ</a></li>
+        <li><a href="#quest.map">冒険診断</a></li>
+        <li><a href="#quest">クエスト</a></li>
+        <li><a href="#chat">Live Chat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+   <section id="main-view" class="main-view">
+      <div class="main-content">
+        <h1 class="title">攻略せよ!<br>マイナビEXPO</h1>
+        <p class="catch">―迷ってもいい。動き出せば、何かが見つかる。</p>
+        <a href="https://job.mynavi.jp/" class="entry-button" target="_blank">マイナビEXPOに申し込む</a>
+      </div>
+      <div class="main-image">
+        <img src="img/ni01sozai02.png" alt="冒険イラスト">
+      </div>
+    </section>
+    <img src="img/ni01sozai03.png" alt="草の背景" class="grass">
+  </main>
+
+	<!-- ② サイトの説明 -->
+<section class="about-section">
+  <div class="about-container">
+    <h2 class="about-title">意外と気楽なマイナビEXPO。</h2>
+    <div class="about-body">
+      <p>
+        このサイトは、「マイナビ就活EXPO」を “冒険” に見立てた特設ページです。<br>
+        タイプ診断で自分だけの就活スタイルを見つけ、診断結果から手に入る“攻略MAP”を片手に会場を探索。<br>
+       会場ではクエストを達成しながら企業との出会いを増やし、分からないことや不安はLive Chatで即解決。<br>
+        初めての就活も、仲間と挑む冒険も、このサイトがあればきっと楽しく攻略できるはず。<br>
+       さあ、あなたの就活冒険を始めましょう!!
+      </p>
+     
+    </div>
+    <div class="button-group">
+      <a href="#quest.map" class="nav-button">診断に進む</a>
+      <a href="#quest" class="nav-button">クエストを見る</a>
+      <a href="https://job.mynavi.jp/" class="nav-button" target="_blank">EXPOに応募する</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ③診断-->
+<section class="section" id="quest.map">
+  <div class="container">
+    <div class="header">
+      <h1>🌟 冒険診断 🌟</h1>
+      <p>あなたの就活スタイルを診断します！</p>
+    </div>
+
+    <form id="diagnosisForm">
+      <div class="question">
+		  <!-- Q1-->
+        <div class="question-title">Q1. 就活イベントに行くなら、あなたは？</div>
+        <div class="options">
+          <div class="option">
+            <input type="radio" id="q1a" name="q1" value="冒険">
+            <label for="q1a">気になる企業からとにかく回ってみる</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q1b" name="q1" value="探究">
+            <label for="q1b">気になる業界の比較を中心にしたい</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q1c" name="q1" value="挑戦">
+            <label for="q1c">自分が成長できそうな会社を探したい</label>
+          </div>
+        </div>
+      </div>
+
+ 
+	     <!-- Q2 -->
+      <div class="question">
+        <div class="question-title">Q2. あなたの情報収集スタイルは？</div>
+        <div class="options">
+          <div class="option">
+            <input type="radio" id="q2a" name="q2" value="冒険">
+            <label for="q2a">まず体験！話を聞きに行ってみる</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q2b" name="q2" value="探究">
+            <label for="q2b">ネットや口コミをじっくり調べてから動く</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q2c" name="q2" value="挑戦">
+            <label for="q2c">先輩の体験談や研修制度など“中身”を重視する</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="question">
+        <div class="question-title">Q3. ブースで話すとしたら、どんな話を聞きたい？</div>
+        <div class="options">
+          <div class="option">
+            <input type="radio" id="q3a" name="q3" value="冒険">
+            <label for="q3a">会社の雰囲気や社員のノリ</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q3b" name="q3" value="探究">
+            <label for="q3b">他社との違いや業界の将来性</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q3c" name="q3" value="挑戦">
+            <label for="q3c">入社後の成長・キャリアアップの流れ</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="question">
+        <div class="question-title">Q4. あなたの就活スタンスに近いのは？</div>
+        <div class="options">
+          <div class="option">
+            <input type="radio" id="q4a" name="q4" value="冒険">
+            <label for="q4a">面白そうな会社を見つけてワクワクしたい</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q4b" name="q4" value="探究">
+            <label for="q4b">納得感ある選択ができるように分析したい</label>
+          </div>
+          <div class="option">
+            <input type="radio" id="q4c" name="q4" value="挑戦">
+            <label for="q4c">自分に合った成長環境を見つけたい</label>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">🔍 診断結果を見る</button>
+    </form>
+      
+	  
+	  <div id="result" class="result">
+      <h3>あなたの就活タイプは...</h3>
+      <div id="resultType" class="result-type"></div>
+      <div id="resultDescription" class="result-description"></div>
+
+      <div class="strategy-section">
+        <h4>☑あなた専用の攻略戦略</h4>
+        <div class="strategy-title" id="strategyTitle"></div>
+        <div class="tips-list" id="tipsList"></div>
+
+        <div class="map-download">
+          <div class="map-preview">
+            <div class="map-icon">📋</div>
+            <div class="map-info">
+              <div class="map-title" id="mapTitle"></div>
+              <div class="map-subtitle">効率的な会場回りのコツが満載！</div>
+            </div>
+          </div>
+			
+ <div class="map-image-group">
+  <img id="img-adventure" src="img/ni01sozai04.png" alt="冒険者マップ" style="display: none; max-width: 100%;">
+  <img id="img-explore" src="img/ni01sozai05.png" alt="探究者マップ" style="display: none; max-width: 100%;">
+  <img id="img-grow" src="img/ni01sozai06.png" alt="挑戦者マップ" style="display: none; max-width: 100%;">
+  
+</div>
+          <a id="mapDownloadLink" href="" class="download-btn" download>📥 マップをダウンロード</a>
+        </div>
+      </div>
+
+      <button onclick="resetForm()" class="reset-btn">もう一度診断する</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- ④ クエスト -->
+<section class="section" id="quest">
+  <div class="card fadeInUp">
+    <h2>⚔️クエスト⚔️</h2>
+    
+
+    <div class="progress-section">
+      <div class="progress-title">
+        <span>🗺️ クエスト進行状況</span>
+        <span id="progressText">0% (0/6)</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+
+    <div class="quest-categories">
+      <!-- メインクエスト -->
+      <div class="quest-category main">
+        <div class="category-header">
+          <span class="category-icon">⚔️</span>
+          <span class="category-title">メイン クエスト</span>
+        </div>
+        <ul class="quest-list">
+          <li class="quest-item" data-quest="booth3" data-exp="100">
+            <div class="quest-content">
+              <div class="quest-checkbox"></div>
+              <div class="quest-text">
+                <div class="quest-title">🏰 企業を探索せよ</div>
+                <div class="quest-description">3つ以上の企業を訪れ、その秘密を調査するのだ</div>
+              </div>
+              <div class="quest-reward">+100 Gold</div>
+            </div>
+          </li>
+          <li class="quest-item" data-quest="booth5" data-exp="200">
+            <div class="quest-content">
+              <div class="quest-checkbox"></div>
+              <div class="quest-text">
+                <div class="quest-title">🗡️ 企業研究の達人</div>
+                <div class="quest-description">5つ以上の企業を制覇し、詳細な情報を収集せよ</div>
+              </div>
+              <div class="quest-reward">+200 Gold</div>
+            </div>
+          </li>
+          <li class="quest-item" data-quest="business-card" data-exp="150">
+            <div class="quest-content">
+              <div class="quest-checkbox"></div>
+              <div class="quest-text">
+                <div class="quest-title">📜 企業の人と対話</div>
+                <div class="quest-description">企業の人と直接話してみよう</div>
+              </div>
+              <div class="quest-reward">+150 Gold</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ソーシャルクエスト -->
+      <div class="quest-category social">
+        <div class="category-header">
+          <span class="category-icon">🤝</span>
+          <span class="category-title">ソーシャル クエスト</span>
+        </div>
+        <ul class="quest-list">
+          <li class="quest-item" data-quest="senior-talk" data-exp="120">
+            <div class="quest-content">
+              <div class="quest-checkbox"></div>
+              <div class="quest-text">
+                <div class="quest-title">📚知識の宝庫を探れ！</div>
+                <div class="quest-description">資料コーナーに行って企業の情報を得よう！</div>
+              </div>
+              <div class="quest-reward">+120 Gold</div>
+            </div>
+          </li>
+          <li class="quest-item" data-quest="chat-question" data-exp="80">
+            <div class="quest-content">
+              <div class="quest-checkbox"></div>
+              <div class="quest-text">
+                <div class="quest-title">💭 魔法の伝言板に参加</div>
+                <div class="quest-description">Live Chatで質問してみよう</div>
+              </div>
+              <div class="quest-reward">+80 Gold</div>
+            </div>
+          </li>
+          <li class="quest-item" data-quest="new-friend" data-exp="100">
+            <div class="quest-content">
+              <div class="quest-checkbox"></div>
+              <div class="quest-text">
+                <div class="quest-title">🤝 仲間を見つけよう</div>
+                <div class="quest-description">他の冒険者と友好関係を結び、連絡手段を確保せよ</div>
+              </div>
+              <div class="quest-reward">+100 Gold</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- ⑤ Live Chat（NPC付き） -->
+<section class="section" id="chat">
+  <div class="card">
+    <h2>💭 Live Chat💭  </h2>
+
+    <!-- NPC案内 -->
+    <div class="live-chat-wrapper">
+      <img src="img/ni01sozai07.png" alt="ガイドキャラ" class="npc">
+      <div class="chat-bubble">
+        こんにちは！オープンチャットへようこそ🎉<br>
+        気になることがあれば何でもお気軽に質問してくださいね！
+      </div>
+    </div>
+
+    <!-- ユーザー名設定 -->
+    <div class="user-setup" id="userSetup">
+      <span>💭 参加者名を入力してください：</span>
+      <input type="text" id="usernameInput" placeholder="例：田中太郎" maxlength="20">
+      <button onclick="setUsername()">参加</button>
+    </div>
+
+    <!-- オンライン参加者数 -->
+    <div class="online-counter" id="onlineCounter" style="display: none;">
+      🟢 現在 <span id="onlineCount">1</span> 名が参加中
+    </div>
+
+    <!-- チャット履歴 -->
+    <div class="chat-history" id="chatHistory"></div>
+
+    <!-- 入力エリア -->
+    <div class="chat-input-area" id="inputArea" style="display: none;">
+      <textarea 
+        id="chatInput" 
+        class="chat-input" 
+        placeholder="例：履歴書っていつ書くの？面接のコツを教えて！"
+        rows="1"
+      ></textarea>
+      <button class="send-btn" id="sendBtn" onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+</section>
+	
+	
+	<!-- SNSロゴ（装飾のみ／クリック不可） -->
+<div class="sns-logos" aria-label="SNSロゴ一覧">
+  <img src="img/xlogo.png" alt="" class="sns-logo" draggable="false">
+</div>
+
+
+
+<!-- ⑥ フッター -->
+<footer>
+  <p>&copy; 2025 攻略せよ！マイナビEXPO </p>
+</footer>
+<script src="script/script.js"></script>
+<script src="script/livechat.js"></script>
+<script src="script/Untitled-1.js"></script>
+ 
+</body>
+</html>

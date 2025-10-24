@@ -1,0 +1,412 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+
+body {
+  margin: 0;
+  font-family: "Yu Gothic", sans-serif;
+  background-color: #EFE8DD;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 30px;
+}
+
+.logo {
+  height: 70px;
+  margin-top: 20px;
+}
+
+/* アイコンを右上に固定 */
+.hamburger-menu{
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: 10000;
+  width: 60px;
+  height: auto;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* メニューも画面基準で固定表示（初期は非表示） */
+#nav-list{
+  position: fixed;      /* ← 重要：absolute ではなく fixed */
+  top: 56px;            /* アイコンの下に出す初期値（JSで微調整） */
+  right: 16px;
+  z-index: 9999;
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
+  display: none;
+}
+
+/* hidden を外したら表示 */
+#nav-list:not(.hidden){ display: block; }
+
+#nav-list li a{
+  display:block;
+  padding:12px 18px;
+  color:#333;
+  text-decoration:none;
+  white-space:nowrap;
+}
+#nav-list li a:hover{
+  background:#f6f6f6;
+  color:darkcyan;
+}
+
+
+.main-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 30px;
+}
+
+.main-content {
+  max-width: 50%;
+  
+}
+
+.title {
+  font-size: 80px;
+  margin-bottom: 0;
+  font-family: "ab-countryroad", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  color: darkcyan;
+}
+
+.catch {
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.entry-button {
+  display: inline-block;
+  padding: 15px 20px;
+  background-color: #EE6C8A;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.main-image img {
+  width: 620px;
+}
+
+.grass {
+  width: 100%;
+  display: block;
+  margin-top: -90px;
+}
+
+.section {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #EFE8DD;
+  background-image: none;
+ 
+	
+}
+
+.section .card {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.card p {
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+h1{
+  font-family: "Yusei Magic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  color: darkcyan;
+}
+
+h2 {
+  font-family: "Yusei Magic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  color: darkcyan;
+  text-align: center
+  
+}
+
+.about-section {
+  background-color: #EFE8DD;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #2f2f2f;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 1.05em;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.about-title {
+  font-family: "Yusei Magic", sans-serif;
+  font-size: 2em;
+  color: #143D4D;
+  margin-bottom: 40px;
+}
+
+
+.button-group {
+  margin-top: 30px;
+}
+
+.nav-button {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 24px;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.nav-button:hover {
+  background-color: #3e8e41;
+  transform: translateY(-2px);
+}
+
+.quest-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 20px 20px 20px;
+  
+}
+
+.quest-list li {
+  list-style: none;
+}
+
+.quest-item {
+  background:  #c9a86f;
+  box-sizing: border-box; /* ← これがあるとpaddingやborderも幅に含まれる */
+  
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 100%;
+}
+
+.quest-item.completed {
+  background:  #008b8b;
+ 
+}
+
+.quest-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.quest-checkbox {
+  width: 24px;
+  height: 24px;
+
+  border-radius: 6px;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.quest-checkbox.checked {
+  background:  #fff;
+  border-color: #fff;
+}
+
+
+.quest-text {
+  flex: 1;
+}
+
+.quest-title {
+  font-weight: bold;
+  font-size: 18px;
+  font-family: "Noto Sans JP", serif;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+
+.quest-description {
+  font-size: 14px;
+  color: #fff;
+}
+
+.quest-reward {
+  background: #f3e4c2;
+  color: #4b3d2a;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.progress-section {
+  margin: 30px 0;
+}
+
+.progress-title {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.category-title{
+	font-weight: bold;
+	margin-top: 10px;
+	font-size: 20px;
+}
+
+.progress-bar {
+  background: #2c1810;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  
+  
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ff6b35, #f7931e, #ffd700);
+  transition: width 1s ease-in-out;
+  border-radius: 10px;
+}
+
+
+
+
+.chat-input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.chat-response {
+  padding: 15px;
+  background-color: #EFEFEF;
+  border-left: 4px solid #4CAF50;
+}
+
+.live-chat-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.npc {
+  width: 100px;
+ 
+}
+
+.chat-bubble {
+  background-color: #f3e4c2;
+  padding: 10px;
+  left: auto;
+  margin-top: 10px;
+  border-radius: 16px;
+  max-width: 70%;
+  position: relative;
+  font-size: 16px;
+  color: #4b3d2a;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.chat-bubble::after {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: -17px;
+  border: 10px solid transparent;
+  border-right-color: #f3e4c2;
+}
+.live-chat-wrapper {
+  display: flex;
+  align-items: center; /* 縦方向中央寄せ */
+  justify-content: center; /* 横方向中央寄せ */
+  gap: 10px; /* キャラと吹き出しの間隔 */
+}
+
+/* ========== SNSロゴ（装飾のみ） ========== */
+.sns-logos{
+  
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px;
+   background-color: #EFE8DD;
+  border-radius: 12px;
+}
+.sns-logo{
+  width: 36px;    /* お好みで 24〜48px */
+  height: 36px;
+  object-fit: contain;
+  pointer-events: none; /* クリック無効 */
+  user-select: none;
+  
+}
+.sns-logo:hover{
+  filter: grayscale(0%) opacity(1); /* 置いといてもOK（クリックは不可）*/
+}
+
+
+footer {
+  text-align: center;
+  padding: 10px;
+  
+  background-color: darkcyan;
+  color: white;
+}
+
+
